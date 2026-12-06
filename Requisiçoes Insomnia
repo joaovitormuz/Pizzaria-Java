@@ -1,0 +1,413 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1796085785341
+  modified: 1796085785341
+  description: ""
+collection:
+  - name: Pizzaria
+    meta:
+      id: fld_21ce7be09cd2485dbaecc03865c805d0
+      created: 1796392836136
+      modified: 1796392836136
+      sortKey: -1796392836136
+      description: ""
+    children:
+      - url: http://localhost:8081/api/produtos
+        name: Cadastrar Produto
+        meta:
+          id: req_87907d7fb41a45d4b23bb7feeb1fcb38
+          created: 1796392838153
+          modified: 1796563600471
+          isPrivate: false
+          description: ""
+          sortKey: -1796392951542.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "nome": "",
+                "descricao": "Pizza de teste",
+                "categoria": "Pizza",
+                "preco": -10.00,
+                "disponibilidade": true
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/produtos
+        name: " Listar Todos - Produto"
+        meta:
+          id: req_356e91635c004672adb12486c305139b
+          created: 1796392893796
+          modified: 1796564514330
+          isPrivate: false
+          description: ""
+          sortKey: -1796392904004.625
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/produtos/1
+        name: Buscar por ID - Produto
+        meta:
+          id: req_0d315349b8784fbdb323425bdd61de2b
+          created: 1796392921019
+          modified: 1796557312000
+          isPrivate: false
+          description: ""
+          sortKey: -1796392921019
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/produtos/1
+        name: Atualizar - Produto
+        meta:
+          id: req_93db8bc2ebce4430a30e5e53ad769cb8
+          created: 1796392982066
+          modified: 1796497802870
+          isPrivate: false
+          description: ""
+          sortKey: -1796392982066
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "nome": "Pizza Calabresa Especial",
+                "descricao": "Pizza de calabresa, queijo, cebola e orégano",
+                "categoria": "Pizza",
+                "preco": 49.90,
+                "disponibilidade": true
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/produtos/1
+        name: "Delete - Produto "
+        meta:
+          id: req_d80ce965c5ff4e3898186d0bc32b4618
+          created: 1796393317875
+          modified: 1796557316035
+          isPrivate: false
+          description: ""
+          sortKey: -1796393317875
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/produtos/disponiveis
+        name: Listar Disponiveis - Produto
+        meta:
+          id: req_b5ef691bf9574c4c91d3159c7c0d6385
+          created: 1796421758835
+          modified: 1796491157023
+          isPrivate: false
+          description: ""
+          sortKey: -1796392907407.5
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/clientes
+        name: Listar - Cliente
+        meta:
+          id: req_42de14422ea640d4bc1011ba5a1e424b
+          created: 1796491748993
+          modified: 1796562987616
+          isPrivate: false
+          description: ""
+          sortKey: -1796491748993
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/clientes
+        name: Cadastrar - Cliente
+        meta:
+          id: req_92ed27cfdd824acf878a1759abcb8bda
+          created: 1796492151641
+          modified: 1796563589455
+          isPrivate: false
+          description: ""
+          sortKey: -1796492517265
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "username": "cliente_teste",
+                "nome": "Cliente Teste",
+                "email": "cliente@teste.com",
+                "numeroTelefone": "35999999999",
+                "endereco": "Rua das Flores, 123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/clientes/17
+        name: Atualizar - Cliente
+        meta:
+          id: req_da3e5d2859634a90972d26965d1892c9
+          created: 1796493285537
+          modified: 1796557350423
+          isPrivate: false
+          description: ""
+          sortKey: -1796493285537
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "username": "cliente_atualizado",
+                "nome": "Cliente Atualizado",
+                "email": "atualizado@teste.com",
+                "numeroTelefone": "35988888888",
+                "endereco": "Rua Nova, 456"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/clientes/19
+        name: Deletar - Cliente
+        meta:
+          id: req_a73c1378a87e4ed481e27a3bb9d9f7b4
+          created: 1796493958522
+          modified: 1796563301312
+          isPrivate: false
+          description: ""
+          sortKey: -1796493958522
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/pedidos
+        name: Listar - Pedido
+        meta:
+          id: req_822ae919f1c94cd58592513fddf6faf1
+          created: 1796495258901
+          modified: 1796565770135
+          isPrivate: false
+          description: ""
+          sortKey: -1796495258901
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/pedidos
+        name: Cadastrar - Pedido
+        meta:
+          id: req_27b73716bf78413487c0e28f29904bc6
+          created: 1796495359078
+          modified: 1796563588001
+          isPrivate: false
+          description: ""
+          sortKey: -1796495359078
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "clienteId": 19,
+                "tipoEntrega": "Retirada",
+                "enderecoEntrega": "Retirada no estabelecimento",
+                "tempoEstimado": 30,
+                "itens": [
+                    {
+                        "produtoId": 1,
+                        "quantidade": 2
+                    },
+                    {
+                        "produtoId": 2,
+                        "quantidade": 1
+                    }
+                ]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/pedidos/13
+        name: Buscar por ID - Pedido
+        meta:
+          id: req_c2ae9f4a3b184fcca7f05a656438dd13
+          created: 1796495636705
+          modified: 1796565827859
+          isPrivate: false
+          description: ""
+          sortKey: -1796495308989.5
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/clientes/19
+        name: Buscar por ID - Cliente
+        meta:
+          id: req_627ec7273e6946d3a3d5a01833cba9a7
+          created: 1796562969054
+          modified: 1796563276418
+          isPrivate: false
+          description: ""
+          sortKey: -1796492133129
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/pedidos/13
+        name: Atualizar - Pedido
+        meta:
+          id: req_65c164b10aa84b5597e3165b80163744
+          created: 1796565801537
+          modified: 1796565822904
+          isPrivate: false
+          description: ""
+          sortKey: -1796565801537
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "tempoEstimado": 45,
+                "tipoEntrega": "Retirada",
+                "enderecoEntrega": "Retirada no estabelecimento",
+                "itens": [
+                    {
+                        "produtoId": 1,
+                        "quantidade": 1
+                    },
+                    {
+                        "produtoId": 2,
+                        "quantidade": 2
+                    }
+                ]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/api/pedidos/13
+        name: Deletar - Pedido
+        meta:
+          id: req_99a50e8123a447a4ab7b27fce69232fa
+          created: 1796565866081
+          modified: 1796565882281
+          isPrivate: false
+          description: ""
+          sortKey: -1796565866081
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1796085813068
+    modified: 1796085813068
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1796085813053
+    modified: 1796085813053
+    isPrivate: false

@@ -1,23 +1,30 @@
+
 CREATE DATABASE  db_pizzaria_lp2;
 
 USE db_pizzaria_lp2;
 
-CREATE TABLE Usuario (
-    usuario_id INT AUTO_INCREMENT PRIMARY KEY,
-    password VARCHAR(255) NOT NULL,
+
+
+CREATE TABLE usuario (
+    usuario_id INT NOT NULL AUTO_INCREMENT,
+    password VARCHAR(150) NOT NULL,
     last_login DATETIME NULL,
-    is_superuser BOOLEAN NOT NULL DEFAULT FALSE,
-    username VARCHAR(150) NOT NULL UNIQUE,
-    first_name VARCHAR(150) NOT NULL DEFAULT '',
-    last_name VARCHAR(150) NOT NULL DEFAULT '',
+    is_superuser TINYINT(1) NOT NULL DEFAULT 0,
+    username VARCHAR(150) NOT NULL,
+    first_name VARCHAR(150) NOT NULL,
+    last_name VARCHAR(150) NOT NULL,
     email VARCHAR(254) NULL,
-    is_staff BOOLEAN NOT NULL DEFAULT FALSE,
-    is_active BOOLEAN NOT NULL DEFAULT TRUE,
+    is_staff TINYINT(1) NOT NULL DEFAULT 0,
+    is_active TINYINT(1) NOT NULL DEFAULT 1,
     date_joined DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     nome VARCHAR(100) NOT NULL,
     numero_telefone VARCHAR(20) NOT NULL,
-    endereco VARCHAR(255) NOT NULL
-) ENGINE=InnoDB;
+    endereco VARCHAR(255) NOT NULL,
+
+    PRIMARY KEY (usuario_id),
+    UNIQUE KEY uk_usuario_username (username)
+) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4;
 
 
 CREATE TABLE Cliente (
